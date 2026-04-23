@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "mcp_office": {
+      "type": "remote",
+      "url": "http://127.0.0.1:8092/mcp",
+      "enabled": true,
+      "timeout": 20000
+    }
+  }
+}

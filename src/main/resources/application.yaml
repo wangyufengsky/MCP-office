@@ -1,0 +1,31 @@
+server:
+  port: 8092
+
+spring:
+  application:
+    name: MCP-office
+  ai:
+    mcp:
+      server:
+        enabled: true
+        protocol: STREAMABLE
+        name: mcp-office
+        version: 0.0.1
+        request-timeout: 20s
+        tool-change-notification: true
+        streamable-http:
+          mcp-endpoint: /mcp
+
+app:
+  mcp:
+    office:
+      allowed-extensions:
+        - xls
+        - xlsx
+        - pdf
+        - docx
+        - md
+        - markdown
+      max-file-size-bytes: 10485760
+      temp-dir: ${java.io.tmpdir}/mcp-office
+      template-dir: template
